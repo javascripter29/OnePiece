@@ -1,17 +1,21 @@
+# 🌐 Website Link
+
+https://one-piece-malasayproj.vercel.app/
+
 # 🏴‍☠️ One Piece Grand Line Archive
 
-Кинематографичный React-сайт по миру **One Piece**: арки, команда Соломенной Шляпы и ключевые острова в формате аккуратного интерактивного архива.
+An immersive React + TypeScript web experience built as a cinematic archive for the world of **One Piece**. The project presents major story arcs, Straw Hat crew members, and iconic islands through responsive layouts, rich media, and clean component architecture.
 
-## ✨ Что внутри
+## ✨ Why It Stands Out
 
-- 🎬 Адаптивный hero-блок с фоновым видео
-- 🧭 Страницы арок, персонажей и островов
-- 📱 Корректная мобильная версия
-- ⚡ Быстрая сборка на Vite
-- 🎨 Tailwind CSS для чистого и гибкого UI
-- 🧩 Разделённая структура компонентов, данных, типов и утилит
+- 🎬 Full-screen video hero with polished visual layering
+- 🧭 Dedicated pages for arcs, characters, and islands
+- 📱 Responsive experience for desktop and mobile users
+- ⚡ Fast Vite build with TypeScript safety
+- 🎨 Tailwind CSS styling with reusable UI components
+- 🧩 Organized structure for content, routing, utilities, and layouts
 
-## 🛠️ Стек
+## 🛠️ Tech Stack
 
 - React
 - TypeScript
@@ -20,31 +24,31 @@
 - React Router
 - Lucide React
 
-## 🚀 Локальный запуск
+## 🚀 Getting Started Locally
 
 ```bash
 npm install
 npm run dev
 ```
 
-Локально проект откроется на:
+Local URL:
 
 ```text
 http://localhost:5173/
 ```
 
-## 📦 Сборка
+## 📦 Production Build
 
 ```bash
 npm run build
 ```
 
-## 🗂️ Структура
+## 🗂️ Project Structure
 
 ```text
 src/
-  components/   UI, layout, секции и страницы
-  constants/    данные и навигация
-  types/        TypeScript-типы
-  utils/        вспомогательные функции
+  components/   Pages, sections, layouts, and reusable UI
+  constants/    Navigation and content data
+  types/        Shared TypeScript types
+  utils/        Helper functions
 ```
