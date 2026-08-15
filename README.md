@@ -1,6 +1,6 @@
 # 🌐 Website Link
 
-https://one-piece-malasayproj.vercel.app/
+https://one-piece-taupe-delta.vercel.app/
 
 # 🏴‍☠️ One Piece Grand Line Archive
 
